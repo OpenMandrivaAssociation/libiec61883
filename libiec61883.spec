@@ -5,10 +5,10 @@
 Summary:	Streaming library for IEEE1394
 Name:		libiec61883
 Version:	1.2.0
-Release:	22
+Release:	23
 License:	LGPLv2
 Group:		System/Libraries
-Url:		https://dennedy.org/libiec61883/
+Url:		https://linux1394.org/
 Source0:	https://mirrors.edge.kernel.org/pub/linux/libs/ieee1394/%{name}-%{version}.tar.gz
 Patch0:		libiec61883-automake-1.13.patch
 BuildRequires:	autoconf
